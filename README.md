@@ -64,5 +64,165 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Adsterra is a company surfaced via the API Evangelist harvest backlog (source: tag-qc-web) and added to the network as a stub for full-pipeline profiling.
-- https://adsterra.com
+Adsterra is an online advertising network, founded in 2013, connecting advertisers and publishers through CPM, CPC, CPA and other pricing models, with ad formats, SmartLinks and real-time bidding. It offers a Publishers API for pulling statistics and managing domains, placements and SmartLinks, and a Partners (Advertisers) API for managing advertising campaigns and reading performance statistics, both authenticated with an X-API-Key token issued in the user panel.
+
+**Areas:** Company · Advertising · Ad Network · Advertisers · Publishers · Monetization · Marketing · Statistics
+
+## Adsterra on APIs.io
+
+Everything profiled for Adsterra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adsterra-com/](https://apis.io/providers/adsterra-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Adsterra Statistics API](https://apis.io/apis/adsterra-com/adsterra-com-advertisers-documentation-statistics-api/) — The statistics API from Adsterra, for statistics.
+- [Adsterra Balance API](https://apis.io/apis/adsterra-com/adsterra-com-balance-api/) — The balance API from Adsterra, for balance.
+- [Adsterra Banner API](https://apis.io/apis/adsterra-com/adsterra-com-banner-api/) — The banner API from Adsterra, for banner.
+- [Adsterra Campaign API](https://apis.io/apis/adsterra-com/adsterra-com-campaign-api/) — The campaign API from Adsterra, for campaign.
+- [Adsterra Campaigns API](https://apis.io/apis/adsterra-com/adsterra-com-campaigns-api/) — The campaigns API from Adsterra, for campaigns.
+- [Adsterra Custom Bids API](https://apis.io/apis/adsterra-com/adsterra-com-custom-bids-api/) — The custom-bids API from Adsterra, for custom-bids.
+- [Adsterra Dictionary API](https://apis.io/apis/adsterra-com/adsterra-com-dictionary-api/) — The dictionary API from Adsterra, for dictionary.
+- [Adsterra Domains API](https://apis.io/apis/adsterra-com/adsterra-com-domains-api/) — The Domains API from Adsterra, for domains.
+- [Adsterra Linking API](https://apis.io/apis/adsterra-com/adsterra-com-linking-api/) — The linking API from Adsterra, for linking.
+- [Adsterra Placements API](https://apis.io/apis/adsterra-com/adsterra-com-placements-api/) — The Placements API from Adsterra, for placements.
+- [Adsterra Pricing Settings API](https://apis.io/apis/adsterra-com/adsterra-com-pricing-settings-api/) — The pricing-settings API from Adsterra, for pricing-settings.
+- [Adsterra Statistics API](https://apis.io/apis/adsterra-com/adsterra-com-publishers-documentation-statistics-api/) — The statistics API from Adsterra, for statistics.
+- [Adsterra Smart Links API](https://apis.io/apis/adsterra-com/adsterra-com-smartlinks-api/) — The SmartLinks API from Adsterra, for smartlinks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Adsterra Agentic Access](https://apis.io/agentic-access/adsterra-com/adsterra-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CampaignInfo](https://apis.io/schemas/adsterra-com/adsterra-com-campaign-info/)
+- [Country](https://apis.io/schemas/adsterra-com/adsterra-com-country-api/)
+- [CustomBidsCollection](https://apis.io/schemas/adsterra-com/adsterra-com-custom-bids-collection/)
+- [DictionaryBrowserApi](https://apis.io/schemas/adsterra-com/adsterra-com-dictionary-browser-api/)
+- [PricingSettingsCollection](https://apis.io/schemas/adsterra-com/adsterra-com-pricing-settings-collection/)
+- [WhitelistEditSchema](https://apis.io/schemas/adsterra-com/adsterra-com-whitelist-edit-schema/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Adsterra Com Context](https://apis.io/jsonld/adsterra-com/adsterra-com-context/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Adsterra Partners Api Overlay](https://apis.io/overlays/adsterra-com/adsterra-com-partners-api-overlay/)
+- [Adsterra Publishers Api Overlay](https://apis.io/overlays/adsterra-com/adsterra-com-publishers-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adsterra API Rules](https://apis.io/rules/adsterra-com/adsterra-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Adsterra Authentication](https://apis.io/security/adsterra-com/adsterra-com-authentication/)
+- [Adsterra Domain Security](https://apis.io/security/adsterra-com/adsterra-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Adsterra Plans Pricing](https://apis.io/plans/adsterra-com/adsterra-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Adsterra Rate Limits](https://apis.io/rate-limits/adsterra-com/adsterra-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://adsterra.com/)
+- [Documentation](https://help-publishers.adsterra.com/en/)
+- [Getting started](https://help-publishers.adsterra.com/en/collections/2270069-getting-started-with-adsterra)
+- [API reference](https://docs.adsterratools.com/public/v3/publishers-api)
+- [Pricing](https://adsterra.com/pricing-models/)
+- [Sign up](https://beta.partners.adsterra.com/signup/)
+- [Blog](https://adsterra.com/blog/)
+- [Terms of service](https://adsterra.com/publishers-terms-cpa/)
+- [Privacy policy](https://adsterra.com/privacy-policy-managed/)
+
+## API Evangelist rating
+
+**Kin Score 66.3** — strong · rubric 0.42.1 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 72.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.8 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 38.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adsterra-com/](https://apis.io/providers/adsterra-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Adsterra: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/adsterra-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
